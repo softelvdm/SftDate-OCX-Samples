@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftDateOCXDir Condition="'$(SftDateOCXDir)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftDate OCX 2.0</SftDateOCXDir>
+  </PropertyGroup>
+</Project>
